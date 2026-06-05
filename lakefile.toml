@@ -1,0 +1,17 @@
+name = "sparseProduct"
+version = "0.1.0"
+defaultTargets = ["sparseProduct"]
+
+# Toolchain: leanprover/lean4:v4.29.0.
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.29.0"
+
+[[lean_lib]]
+name = "SparseProduct"
+
+[[lean_exe]]
+name = "sparseProduct"
+root = "Main"
